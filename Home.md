@@ -8,7 +8,7 @@ It is important to highlight the care of the project with transparency and secur
 
 More details of EOSMsg can be found on the following pages:
 
-* Architecture (Coming soon) 
+* [[Architecture|architecture]]
 * Who EOSMsg works? (Coming soon)
 * FAQ (Coming soon)
 * DApps - JSON Description (Coming soon)
