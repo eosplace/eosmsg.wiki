@@ -13,4 +13,4 @@ More details of EOSMsg can be found on the following pages:
 * [[FAQ|FAQ]]
 * DApps - JSON Description (Coming soon)
 * DApps - Tutorial (Coming soon)
-* DApps - API (Coming soon)
+* [[DApps - API|api]]
