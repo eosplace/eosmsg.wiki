@@ -3,3 +3,6 @@
 All memory RAM used by messages are paid by the senders. And that memory can be released when the destination receives the message or the sender erase a still no received message.
 
 ### Can only EOSJS be used on DApps clients?
+
+No. The developer can use any javascript code to access the EOS network. But the EOSMsg API must be used to sign and push the actions. 
+
