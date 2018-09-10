@@ -55,7 +55,7 @@ transfer("ctgbarbeting", "10.0000 EOS", "0,1,2").then(result => {
 		});
 ```
 
-## adjustIFrameHeigth(h) 
+## adjustIFrameHeight(h) 
 
 ### Description
 
@@ -72,7 +72,7 @@ none
 ### Example
 
 ```javascript
-adjustIFrameHeigth(document.body.scrollHeight);
+adjustIFrameHeight(document.body.scrollHeight);
 ```
 
 ## getCurrentAccount() 
