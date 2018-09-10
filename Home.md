@@ -10,7 +10,7 @@ More details of EOSMsg can be found on the following pages:
 
 * [[Architecture|architecture]]
 * Who EOSMsg works? (Coming soon)
-* FAQ (Coming soon)
+* [[FAQ|FAQ]]
 * DApps - JSON Description (Coming soon)
 * DApps - Tutorial (Coming soon)
 * DApps - API (Coming soon)
