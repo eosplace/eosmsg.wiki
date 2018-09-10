@@ -1,1 +1,16 @@
-Welcome to the eosmsg wiki!
+# Welcome to the eosmsg wiki!
+
+The EOSMsg is a multiplatform, open source application for message exchange and execution of EOS platform DApps.
+
+The aim of EOSMs is to provide a simple way to develop and execute DApps clients and enable communication between users of EOS accounts of these DApps.
+
+It is important to highlight the project with safety and security. The source code is available on GitHub with the GPL3 license. We are open to suggestions and contributions, especially in security issues.
+
+More details of EOSMsg can be found on the following pages:
+
+* Architecture (Coming soon) 
+* Who EOSMsg works? (Coming soon)
+* FAQ (Coming soon)
+* DApps - JSON Descripton (Coming soon)
+* DApps - Tutorial (Coming soon)
+* DApps - API (Coming soon)
