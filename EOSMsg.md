@@ -79,28 +79,58 @@ adjustIFrameHeigth(document.body.scrollHeight);
 
 ### Description
 
+Get the EOSMsg current name account.
+
 ### Parameters
+
+none
 
 ### Return
 
+string
+
 ### Example
+
+```javascript
+var p = getCurrentAccount();
+```
 
 ## getEOSHttpEndpoint() 
 
 ### Description
 
+Get the EOS endpoint used by EOSMsg
+
 ### Parameters
+
+none
 
 ### Return
 
+string
+
 ### Example
+
+```javascript
+var p = getEOSHttpEndpoint();
+```
 
 ## getEOSChainID() 
 
 ### Description
 
+Get the EOS chain id used by EOSMsg
+
 ### Parameters
+
+none
 
 ### Return
 
+string
+
 ### Example
+
+```javascript
+var p = getEOSChainID();
+```
