@@ -1,65 +1,8 @@
-## signAndPush(action)
-
-### Description
-
-Request the sign and push of one action.
-
-### Parameters
-
-* **action**: action into eosjs format
-
-### Return
-
-Return a javascript promisse. 
-
-### Example
-
-```javascript
-signAndPush({
-        account: 'ctgbarbeting',
-        name: 'claim',
-        authorization: [{
-          actor: "trumaedailha",
-          permission: 'active'
-        }],
-        data: { name: "trumaedailha" }
-      }).then(result => {
-			console.log(result);
-      }).catch(exception => {
-			console.log("Claim error");
-      });
-```
-
-## transfer(pto, pamount, pmemo) 
-
-### Description
-
-Request a token transfer. Use the `eosio.token` contract. 
-
-### Parameters
-* ***pto*** : account destination 
-* ***pamount*** : token amount
-* ***pmemo*** : description of transfer
-
-### Return
-
-Return a javascript promisse. 
-
-### Example
-
-```javascript
-transfer("ctgbarbeting", "10.0000 EOS", "0,1,2").then(result => {
-			console.log(result);
-		}).catch(exception => {
-			console.lo("Transfer error");
-		});
-```
-
 ## adjustIFrameHeight(h) 
 
 ### Description
 
-Adjust the height of iframe to ***h***.
+Adjust the height of the iframe to ***h***.
 
 ### Parameters
 
@@ -95,6 +38,25 @@ string
 var p = getCurrentAccount();
 ```
 
+## getEOSChainID() 
+
+### Description
+
+Get the EOS chain id used by EOSMsg
+
+### Parameters
+
+none
+
+### Return
+
+string
+
+### Example
+
+```javascript
+var p = getEOSChainID();
+```
 ## getEOSHttpEndpoint() 
 
 ### Description
@@ -115,25 +77,6 @@ string
 var p = getEOSHttpEndpoint();
 ```
 
-## getEOSChainID() 
-
-### Description
-
-Get the EOS chain id used by EOSMsg
-
-### Parameters
-
-none
-
-### Return
-
-string
-
-### Example
-
-```javascript
-var p = getEOSChainID();
-```
 ## getPublicKey()
 
 ### Description
@@ -154,12 +97,6 @@ string
 var p = getPublicKey();
 ```
 
-
-
-
-
-
-
 ## openLink(purl, ptarget)
 
 ### Description
@@ -179,4 +116,60 @@ none
 
 ```javascript
 openLink("https://www.google.com/", "_blank");
+```
+## signAndPush(action)
+
+### Description
+
+Request the sign and push of one action.
+
+### Parameters
+
+* **action**: action into eosjs format
+
+### Return
+
+Return a javascript promise. 
+
+### Example
+
+```javascript
+signAndPush({
+        account: 'ctgbarbeting',
+        name: 'claim',
+        authorization: [{
+          actor: "trumaedailha",
+          permission: 'active'
+        }],
+        data: { name: "trumaedailha" }
+      }).then(result => {
+			console.log(result);
+      }).catch(exception => {
+			console.log("Claim error");
+      });
+```
+
+## transfer(pto, pamount, pmemo) 
+
+### Description
+
+Request a token transfer. Use the `eosio.token` contract. 
+
+### Parameters
+* ***pto*** : account destination 
+* ***pamount*** : token amount
+* ***pmemo*** : description of transfer
+
+### Return
+
+Return a javascript promise. 
+
+### Example
+
+```javascript
+transfer("ctgbarbeting", "10.0000 EOS", "0,1,2").then(result => {
+			console.log(result);
+		}).catch(exception => {
+			console.lo("Transfer error");
+		});
 ```
