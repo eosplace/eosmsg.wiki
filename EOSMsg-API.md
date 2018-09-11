@@ -134,3 +134,49 @@ string
 ```javascript
 var p = getEOSChainID();
 ```
+## getPublicKey()
+
+### Description
+
+Get the public key of the current private key on EOSMsg
+
+### Parameters
+
+none
+
+### Return
+
+string
+
+### Example
+
+```javascript
+var p = getPublicKey();
+```
+
+
+
+
+
+
+
+## openLink(purl, ptarget)
+
+### Description
+
+Open a link (***purl***) on a target (***ptarget***)
+
+### Parameters
+
+* ***purl***: URL to open
+* ***ptarget***: where the url must be open
+
+### Return
+
+none
+
+### Example
+
+```javascript
+openLink("https://www.google.com/", "_blank");
+```
