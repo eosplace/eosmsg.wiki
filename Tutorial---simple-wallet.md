@@ -44,6 +44,79 @@ Our HTML/Javascript is made with:
 * [JQuery](https://jquery.com/)
 * [EOSJS](https://github.com/EOSIO/eosjs)
 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Simple Wallet</title>
+    <!-- <link rel="shortcut icon" href="favicon.ico"> -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" 
+      integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" 
+      integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+  </head>
+  <body>    
+    <div class="container-fluid">
+      <!-- [[Balance div]] -->
+      <hr/>
+      <h3>You can use that form to make transfers</h3>
+      <!-- [[Transfer form]] -->
+      <hr/>
+      <h3>All your transactions can be checked using the <a href="#">EOSFlare!</a></h3>
+      
+    </div>
+    
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" 
+       integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" 
+       crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" 
+       integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" 
+       crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" 
+       integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" 
+       crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/eosjs@16.0.0/lib/eos.min.js" 
+       integrity="sha512-vNyLnOEb7uFmEtVbLnyZQ9/k4zckM2Vu3jJOKq6XfWEVZG0yKcjDExVN4EQ7e3F+rePWRncMolI2xFi/3qo62A==" 
+       crossorigin="anonymous"></script>
+    <script src="eosmsg.js"></script>
+    
+  </body>
+     <!-- [[javascript to simple wallet]] -->  
+</html>
+```
+#### Balance div
+
+```html
+      <div class="jumbotron jumbotron-fluid">
+	<div class="container">
+	  <h1>Your balance is: <span id="balance"></span></h1>
+	</div>
+      </div>
+```
+#### Transfer form
+
+```html
+      <form>
+	<div class="form-row">
+	  <div class="form-group col-md-6">
+	    <label for="inputTo">To:</label>
+	    <input type="text" class="form-control" id="inputTo" placeholder="To">
+	  </div>
+	  <div class="form-group col-md-6">
+	    <label for="inputAmount">Amount (example: "1.0000 EOS"):</label>
+	    <input type="text" class="form-control" id="inputAmount" placeholder="Amount">
+	  </div>
+	</div>
+	<div class="form-group">
+	  <label for="inputMemo">Memo:</label>
+	  <input type="text" class="form-control" id="inputMemo" placeholder="Memo">
+	</div>
+	<button type="submit" class="btn btn-primary">Transfer</button>
+      </form>
+```
+
 ### Initialize the javascript
 
 ### Code the "show balance"
