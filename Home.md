@@ -14,5 +14,5 @@ More details of EOSMsg can be found on the following pages:
 * How EOSMsg works? (Coming soon)
 * [[FAQ|FAQ]]
 * DApps - JSON Description (Coming soon)
-* DApps - Tutorial (Coming soon)
+* [[DApps - Tutorial|Tutorial simple wallet]]
 * [[DApps - API|EOSMsg API]]
