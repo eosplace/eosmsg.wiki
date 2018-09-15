@@ -10,21 +10,22 @@ Here is a screen shot of the final result:
 
 <img src="https://pbs.twimg.com/media/DnB1IQaXoAITFPF.jpg:large" width="60%"/>
 
+
 ## Steps
 
-1. Write a JSON description;
-1. Build the HTML;
+1. Write a JSON description file;
+1. Create the HTML;
 1. Initialize the javascript;
-1. Code the "show balance";
-1. Code the "transfer";
+1. Create the code to "show balance";
+1. Create the code  to perform a "transfer";
 1. Show links;
 1. All together.
 
-### Write a JSON description
+### Write a JSON description file
 
-All DApps must be described by one JSON file.
+All DApps are described by a JSON file. This information is used to present the application within the user interface.
 
-For our simple wallet, that JSON is used.
+Here is the JSON file for our "simple wallet" project.
 ```JSON
 {
 	"key": "simplewallet", 
@@ -40,6 +41,7 @@ For our simple wallet, that JSON is used.
 }
 
 ```
+
 The `key` is a very important field. It identifies the DApp into EOSMsg platform. The field `image` is used into the card to ***run*** the DApp. More details about the JSON fields are in Wiki.
 
 ### Build the HTML
