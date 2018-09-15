@@ -83,10 +83,15 @@ Our HTML/Javascript is made with:
     <script src="eosmsg.js"></script>
     
   </body>
-     <!-- [[javascript to simple wallet]] -->  
+  <script>
+     /*[[javascript to simple wallet]]*/  
+  </script>
 </html>
 ```
 #### Balance div
+
+Abaixo temos o trecho HTML que mostra o balanço corrente do conta. O valor será incluído na
+tag `span` com id igual a `balance`.
 
 ```html
       <div class="jumbotron jumbotron-fluid">
@@ -96,6 +101,8 @@ Our HTML/Javascript is made with:
       </div>
 ```
 #### Transfer form
+
+O formulário de transfer esta listado abaixo. 
 
 ```html
       <form>
@@ -119,13 +126,69 @@ Our HTML/Javascript is made with:
 
 ### Initialize the javascript
 
+O trecho abaixo é utilizado para iniciar a biblioteca javascript EOSJS. 
+Duas funções da API do EOSMsg são utilizadas. A `getEOSHttpEndpoint()` 
+obtem o endpoint que o EOSMsg esta utilizando para acessar a rede EOS.  
+E a função `getEOSChainID()` retorna o chain id dessa rede.
+
+```javascript
+    //// EOS ////////////
+    var {			 
+	format,			
+	api,
+	ecc,
+	json,
+	Fcbuffer
+    } = Eos.modules;
+    
+    eosconfig = {
+	httpEndpoint: getEOSHttpEndpoint(),
+	chainId:  getEOSChainID(),
+	broadcast: true,
+	verbose: false,
+    };
+    
+    eos = Eos(eosconfig);
+```
+
+Abaixo, a função `ready` do JQuery possibilita que o código na função passada como parâmetro
+seja executado quando a página for carregado. Nesse caso a funcao `updateBalance` é chamada. 
+Essa função obtem o balanço do usuário corrente e coloca o valor formatado no lugar corredo do html
+para exibi-lo. 
+
+```javascript
+    $(document).ready(function() {
+	updateBalance();
+    });
+```
+
+
 ### Code the "show balance"
+
+O `updateBalance` inicialmente obtem qual a conta corrente utilizada pelo EOSMSg. Em seguida,
+a chamada do EOSJS para obter o balanço é usada. Quando o balanço retorna corretamente, ele é escrito
+na tag `span` com id `balance`.
+
+```javascript
+    function updateBalance() {
+	var p = getCurrentAccount();
+	
+	eos.getCurrencyBalance("eosio.token", p)
+	    .then(result => {
+		console.log(result);
+		$("#balance").html(result[0]);
+	    });
+
+	setTimeout(updateBalance, 10000);
+    }
+```
+
 
 ### Code the "transfer"
 
 ### Show links
 
-### All together
+### Puting all together
 
 
 
