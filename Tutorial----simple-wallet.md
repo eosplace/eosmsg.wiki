@@ -18,7 +18,7 @@ Here is a screen shot of the final result:
 * Step 3 - Initialize the javascript;
 * Step 4 - Create the code to "show balance";
 * Step 5 - Create the code  to perform a "transfer";
-* Step 7 - Show links;
+* Step 7 - Present links in the App;
 * Step 8 - Putting all together.
 
 ### Step 1 - Write a JSON description file
@@ -139,10 +139,10 @@ Below we list the form to manage the transfer from users account to another acco
 The code below is used to initialize the EOSJS Javascript library.
 There are two functions from the EOSJS used in EOSMsg: 
 
-* `getEOSHttpEndpoint()` 
+* `getEOSHttpEndpoint()`;
 This function returns the `endpoint` that EOSMsg used to connect to the EOS network.  
 
-* `getEOSChainID()` 
+* `getEOSChainID()`;
 This function returns the `chain id` from the network.
 
 ```javascript
@@ -164,11 +164,10 @@ This function returns the `chain id` from the network.
     
     eos = Eos(eosconfig);
 ```
+The function `ready` from JQuery library executes the code passed as parameter after the page is loaded in the browser.
 
-Abaixo, a função `ready` do JQuery possibilita que o código na função passada como parâmetro
-seja executado quando a página for carregado. Nesse caso a funcao `updateBalance` é chamada. 
-Essa função obtem o balanço do usuário corrente e coloca o valor formatado no lugar corredo do html
-para exibi-lo. 
+In this case, we pass the function `updateBalance`. 
+This function retrieves the current user balance and populates with the formatted amount inside of the correct HTML tag.
 
 ```javascript
     $(document).ready(function() {
@@ -176,12 +175,11 @@ para exibi-lo.
     });
 ```
 
+### Step 4 - Create the code to "show balance";
 
-### Code the "show balance"
+The function `updateBalance` retrieves the account used by EOSMsg and then invokes EOSJS to retrieve the balance.
+After the balance value is returned we format as a string and populate the html `span` tag that has the `id` property set to the string 'balance'.
 
-O `updateBalance` inicialmente obtem qual a conta corrente utilizada pelo EOSMSg. Em seguida,
-a chamada do EOSJS para obter o balanço é usada. Quando o balanço retorna corretamente, ele é escrito
-na tag `span` com id `balance`.
 
 ```javascript
     function updateBalance() {
@@ -197,10 +195,10 @@ na tag `span` com id `balance`.
     }
 ```
 
-### Code the "transfer"
+### Step 5 - Create the code to perform a "transfer";
 
-Abaixo temos como utilizar a função `transfer`. Essa é uma função assíncrona e o sucesso ou falha dessa chamada devem ser tratados.
-
+The function `transfer` below is asynchronous, meaning that the call fires and execution continues until the system returns the value and one of the callbacks is invoked (either `success` or `failure`).
+ 
 ```javascript
     $("#btnTransfer").click(function() {
 	var to = $("#inputTo").val();
@@ -218,9 +216,11 @@ Abaixo temos como utilizar a função `transfer`. Essa é uma função assíncro
     });
 ```
 
-### Show links
+### Step 7 - Present links in the App;
 
-Abrir links diretamente no iframe não é permitido. Por isso o uso da função `openLink` é necessario. Abaixo temos como essa função é usado na Simple Wallet.
+Navigation to another link inside of an iframe is not allowed for security reasons. In order to make go to another link we rely on the function `openLink`.
+
+You can see its use in the snippet below.
 
 ```javascript
     $("#linkEOSFlare").click(function() {
@@ -229,6 +229,6 @@ Abrir links diretamente no iframe não é permitido. Por isso o uso da função 
     });
 ```
 
-### Puting all together
+### Step 8 - Putting all together.
 
-O código completo da DApp Simple Wallet pode ser encontrado [[aqui|https://github.com/eosplace/eosmsg/blob/master/simplewallet.html]].
+The complete source code of the Simple wallet DApp is available  [[here|https://github.com/eosplace/eosmsg/blob/master/simplewallet.html]].
