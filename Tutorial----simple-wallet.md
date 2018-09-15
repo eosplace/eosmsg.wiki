@@ -19,7 +19,7 @@ Here is a screen shot of the final result:
 * Step 4 - Create the code to "show balance";
 * Step 5 - Create the code  to perform a "transfer";
 * Step 7 - Present links in the App;
-* Step 8 - Putting all together.
+* Step 8 - Putting it all together.
 
 ### Step 1 - Write a JSON description file
 
@@ -139,10 +139,12 @@ Below we list the form to manage the transfer from users account to another acco
 The code below is used to initialize the EOSJS Javascript library.
 There are two functions from the EOSJS used in EOSMsg: 
 
-* `getEOSHttpEndpoint()`;
+* `getEOSHttpEndpoint()`
+
 This function returns the `endpoint` that EOSMsg used to connect to the EOS network.  
 
 * `getEOSChainID()`;
+
 This function returns the `chain id` from the network.
 
 ```javascript
@@ -218,7 +220,7 @@ The function `transfer` below is asynchronous, meaning that the call fires and e
 
 ### Step 7 - Present links in the App;
 
-Navigation to another link inside of an iframe is not allowed for security reasons. In order to make go to another link we rely on the function `openLink`.
+Navigation to no-local links inside of an iframe is not allowed for security reasons. In order to go to other links we rely on the function `openLink`.
 
 You can see its use in the snippet below.
 
@@ -229,6 +231,6 @@ You can see its use in the snippet below.
     });
 ```
 
-### Step 8 - Putting all together.
+### Step 8 -  Putting it all together.
 
 The complete source code of the Simple wallet DApp is available  [[here|https://github.com/eosplace/eosmsg/blob/master/simplewallet.html]].
