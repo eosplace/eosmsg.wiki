@@ -216,3 +216,5 @@ Abrir links diretamente no iframe não é permitido. Por isso o uso da função 
 ```
 
 ### Puting all together
+
+O código completo da DApp Simple Wallet pode ser encontrado [[aqui|https://github.com/eosplace/eosmsg/blob/master/simplewallet.html]].
