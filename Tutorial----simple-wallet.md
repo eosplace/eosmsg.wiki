@@ -1,4 +1,4 @@
-In this tutorial, we show how to develop a dapp using the EOSMsg platform. 
+In this tutorial, we show how to develop a DApp using the EOSMsg platform. 
 
 We create a simple EOS wallet DApp. 
 Our wallet can perform the following actions: 
@@ -42,7 +42,8 @@ Here is the JSON file for our "simple wallet" project.
 
 ```
 
-The `key` is a very important field. It identifies the DApp into EOSMsg platform. The field `image` is used into the card to ***run*** the DApp. More details about the JSON fields are in Wiki.
+The `key` field identifies the DApp into EOSMsg platform. 
+The field `image` is used to show a "card" in the user interface. By clicking on the card we ***run*** the DApp. For more details about the JSON fields please refer to the Wiki.
 
 ### Build the HTML
 
