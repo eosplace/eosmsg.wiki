@@ -120,7 +120,7 @@ O formulário de transfer esta listado abaixo.
 	  <label for="inputMemo">Memo:</label>
 	  <input type="text" class="form-control" id="inputMemo" placeholder="Memo">
 	</div>
-	<button type="submit" class="btn btn-primary">Transfer</button>
+	<a id="btnTransfer" class="btn btn-primary">Transfer</a>
       </form>
 ```
 
@@ -179,16 +179,40 @@ na tag `span` com id `balance`.
 		$("#balance").html(result[0]);
 	    });
 
-	setTimeout(updateBalance, 10000);
+	setTimeout(updateBalance, 5000);
     }
 ```
 
-
 ### Code the "transfer"
+
+Abaixo temos como utilizar a função `transfer`. Essa é uma função assíncrona e o sucesso ou falha dessa chamada devem ser tratados.
+
+```javascript
+    $("#btnTransfer").click(function() {
+	var to = $("#inputTo").val();
+	var amount = $("#inputAmount").val();
+	var memo = $("#inputMemo").val();
+
+	transfer(to, amount, memo)
+	    .then(result => {
+		alert("Transfer successs");
+	    })
+	    .catch(exception => {
+		alert(exception);
+	    });
+
+    });
+```
 
 ### Show links
 
+Abrir links diretamente no iframe não é permitido. Por isso o uso da função `openLink` é necessario. Abaixo temos como essa função é usado na Simple Wallet.
+
+```javascript
+    $("#linkEOSFlare").click(function() {
+	var acc = getCurrentAccount();
+	openLink("https://eosflare.io/account/" + acc, "_blank");
+    });
+```
+
 ### Puting all together
-
-
-
