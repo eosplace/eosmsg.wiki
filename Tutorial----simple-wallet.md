@@ -13,7 +13,7 @@ Here is a screen shot of the final result:
 
 ## Steps
 
-1. Write a JSON description file;
+Step 1. Write a JSON description file;
 1. Create the HTML;
 1. Initialize the javascript;
 1. Create the code to "show balance";
