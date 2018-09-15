@@ -13,13 +13,13 @@ Here is a screen shot of the final result:
 
 ## Steps
 
-* Step 1. Write a JSON description file;
-* Step 2. Create the HTML;
-* Step 3. Initialize the javascript;
-* Step 4. Create the code to "show balance";
-* Step 5. Create the code  to perform a "transfer";
-* Step 7. Show links;
-* Step 8. Putting all together.
+* Step 1 - Write a JSON description file;
+* Step 2 - Create the HTML;
+* Step 3 - Initialize the javascript;
+* Step 4 - Create the code to "show balance";
+* Step 5 - Create the code  to perform a "transfer";
+* Step 7 - Show links;
+* Step 8 - Putting all together.
 
 ### Step 1 - Write a JSON description file
 
@@ -52,6 +52,7 @@ Our HTML/Javascript uses the following third party libraries:
 * [JQuery](https://jquery.com/)
 * [EOSJS](https://github.com/EOSIO/eosjs)
 
+#### The main HTML code
 ```html
 <!DOCTYPE html>
 <html>
@@ -96,10 +97,10 @@ Our HTML/Javascript uses the following third party libraries:
   </script>
 </html>
 ```
-#### Balance div
+#### The Balance div
 
-Below we can see the HTML snippet that allows the app to show the current balance in the account.
-The actual value is populated inside of the `span` tag with id named `balance`
+Below we can see the HTML snippet that enables the app to show the current balance in the account.
+The actual value is populated inside of the `span` tag with the id named `balance`
 
 
 ```html
@@ -109,9 +110,9 @@ The actual value is populated inside of the `span` tag with id named `balance`
 	</div>
       </div>
 ```
-#### Transfer form
+#### The Transfer form
 
-O formulário de transfer esta listado abaixo. 
+Below we list the form to manage the transfer from users account to another account. 
 
 ```html
       <form>
@@ -133,12 +134,16 @@ O formulário de transfer esta listado abaixo.
       </form>
 ```
 
-### Initialize the javascript
+### Step 3 - Initialize the javascript
 
-O trecho abaixo é utilizado para iniciar a biblioteca javascript EOSJS. 
-Duas funções da API do EOSMsg são utilizadas. A `getEOSHttpEndpoint()` 
-obtem o endpoint que o EOSMsg esta utilizando para acessar a rede EOS.  
-E a função `getEOSChainID()` retorna o chain id dessa rede.
+The code below is used to initialize the EOSJS Javascript library.
+There are two functions from the EOSJS used in EOSMsg: 
+
+* `getEOSHttpEndpoint()` 
+This function returns the `endpoint` that EOSMsg used to connect to the EOS network.  
+
+* `getEOSChainID()` 
+This function returns the `chain id` from the network.
 
 ```javascript
     //// EOS ////////////
