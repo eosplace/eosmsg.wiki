@@ -14,14 +14,14 @@ Here is a screen shot of the final result:
 ## Steps
 
 Step 1. Write a JSON description file;
-1. Create the HTML;
-1. Initialize the javascript;
-1. Create the code to "show balance";
-1. Create the code  to perform a "transfer";
-1. Show links;
-1. All together.
+Step 2. Create the HTML;
+Step 3. Initialize the javascript;
+Step 4. Create the code to "show balance";
+Step 5. Create the code  to perform a "transfer";
+Step 7. Show links;
+Step 8. Putting all together.
 
-### Write a JSON description file
+### Step 1 - Write a JSON description file
 
 All DApps are described by a JSON file. This information is used to present the application within the user interface.
 
@@ -45,9 +45,9 @@ Here is the JSON file for our "simple wallet" project.
 The `key` field identifies the DApp into EOSMsg platform. 
 The field `image` is used to show a "card" in the user interface. By clicking on the card we ***run*** the DApp. For more details about the JSON fields please refer to the Wiki.
 
-### Build the HTML
+### Step 2 - Create the HTML
 
-Our HTML/Javascript is made with:
+Our HTML/Javascript uses the following third party libraries:
 * [Bootstrap](https://getbootstrap.com)
 * [JQuery](https://jquery.com/)
 * [EOSJS](https://github.com/EOSIO/eosjs)
@@ -98,8 +98,9 @@ Our HTML/Javascript is made with:
 ```
 #### Balance div
 
-Abaixo temos o trecho HTML que mostra o balanço corrente do conta. O valor será incluído na
-tag `span` com id igual a `balance`.
+Below we can see the HTML snippet that allows the app to show the current balance in the account.
+The actual value is populated inside of the `span` tag with id named `balance`
+
 
 ```html
       <div class="jumbotron jumbotron-fluid">
