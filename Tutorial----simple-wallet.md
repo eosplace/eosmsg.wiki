@@ -1,8 +1,13 @@
-That tutorial shows how developing a dapp using the EOSMsg platform. 
-Here we will develop a simple eos wallet. Our simple wallet can: 
+In this tutorial, we show how to develop a dapp using the EOSMsg platform. 
 
-* show the account balance; And 
-* make funds transfer to another account.
+We create a simple EOS wallet DApp. 
+Our wallet can perform the following actions: 
+
+* show the account balance
+* transfer funds to another account.
+
+Here is a screen shot of the final result:
+
 <img src="https://pbs.twimg.com/media/DnB1IQaXoAITFPF.jpg:large" width="60%"/>
 
 ## Steps
