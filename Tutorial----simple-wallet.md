@@ -13,13 +13,13 @@ Here is a screen shot of the final result:
 
 ## Steps
 
-Step 1. Write a JSON description file;
-Step 2. Create the HTML;
-Step 3. Initialize the javascript;
-Step 4. Create the code to "show balance";
-Step 5. Create the code  to perform a "transfer";
-Step 7. Show links;
-Step 8. Putting all together.
+* Step 1. Write a JSON description file;
+* Step 2. Create the HTML;
+* Step 3. Initialize the javascript;
+* Step 4. Create the code to "show balance";
+* Step 5. Create the code  to perform a "transfer";
+* Step 7. Show links;
+* Step 8. Putting all together.
 
 ### Step 1 - Write a JSON description file
 
